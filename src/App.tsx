@@ -27,7 +27,7 @@ export default function App() {
       { icon: "game", title: "Apps and games", body: "2D or 3D by credits, even on Free. Only 3D models are Pro." },
       { icon: "eye", title: "Video and ads", body: "Paper-cut cartoon ads and videos, 15-20 seconds, made from one line." },
       { icon: "bolt", title: "Credits, no surprises", body: "Free 30 credits every day. Credits finish, progress stops — nothing burns silently." },
-      { icon: "rocket", title: "Connect and launch", body: "Connect GitHub and your tools, then take your build live." },
+      { icon: "rocket", title: "Connect your tools", body: "Connect GitHub and your tools. Publishing is coming soon." },
     ]}
     pricingTitle="Simple plans"
     pricingLede="Start free with 30 credits a day. Upgrade when you are ready to ship more."
@@ -36,7 +36,7 @@ export default function App() {
     plans={[
       { name: "Free", price: 0, blurb: "For your first idea.", features: ["30 credits every day", "Website, app, game, video, ads", "Chat-to-build in plain words"], cta: "Start free" },
       { name: "Pro", price: 499, blurb: "For makers shipping every week.", features: ["1,000 credits a month", "3D models included", "Everything in Free"], cta: "Upgrade to Pro", featured: true, badge: "Most popular" },
-      { name: "Business", price: 1499, blurb: "For serious builders.", features: ["5,000 credits a month", "Everything in Pro", "Priority builds"], cta: "Upgrade to Business" },
+      { name: "Business", price: 1499, blurb: "For serious builders.", features: ["5,000 credits a month", "Everything in Pro", "Highest credit limit"], cta: "Upgrade to Business" },
     ]}
     footerNote="Talk. Build. Launch."
     onSubmit={open}
