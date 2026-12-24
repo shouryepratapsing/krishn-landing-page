@@ -1203,7 +1203,7 @@ export default function MosaicPromptTemplate({
             {navLinks}
           </nav>
           <button type="button" className="mpt-cta" onClick={getStarted}>
-            <span>Get Started</span>
+            <span>Start free</span>
           </button>
           <button
             type="button"
@@ -1222,7 +1222,7 @@ export default function MosaicPromptTemplate({
             <div className="mpt-sheet-panel">
               {navLinks}
               <button type="button" className="mpt-cta mpt-cta-wide" onClick={getStarted}>
-                <span>Get Started</span>
+                <span>Start free</span>
               </button>
             </div>
           </div>
@@ -1600,19 +1600,19 @@ const MPT_CSS = `
 .mpt-grain{position:absolute;inset:0;width:100%;height:100%;background:linear-gradient(180deg,rgba(5,5,6,.55),transparent 18%,transparent 70%,rgba(5,5,6,.6));pointer-events:none}
 
 .mpt-header{position:sticky;top:0;z-index:30;height:0}
-.mpt-bar{position:relative;background:rgba(8,8,10,.16);backdrop-filter:blur(28px) saturate(170%);-webkit-backdrop-filter:blur(28px) saturate(170%);display:flex;align-items:center;justify-content:space-between;gap:16px;height:72px;padding:0 clamp(18px,4.6vw,64px);transition:background-color .4s ease,box-shadow .4s ease,backdrop-filter .4s ease}
-.mpt-header.is-scrolled .mpt-bar{background:rgba(8,8,10,.22);backdrop-filter:blur(32px) saturate(180%);-webkit-backdrop-filter:blur(32px) saturate(180%)}
-.mpt-brand{display:inline-flex;align-items:center;gap:11px;font-size:18px;font-weight:600;letter-spacing:-.015em}
+.mpt-bar{--ks-bg:5,5,6;position:relative;display:flex;align-items:center;gap:8px;padding:calc(env(safe-area-inset-top,0px) + 12px) 14px 12px}
+.mpt-bar::before{content:"";position:absolute;inset:0 0 -36px 0;z-index:-1;pointer-events:none;background:linear-gradient(rgba(var(--ks-bg),.96) 25%,rgba(var(--ks-bg),.75) 60%,rgba(var(--ks-bg),0));-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);-webkit-mask-image:linear-gradient(#000 55%,transparent);mask-image:linear-gradient(#000 55%,transparent)}
+.mpt-brand{display:inline-flex;align-items:center;gap:9px;margin-right:auto;min-width:0;font-size:17px;font-weight:800;letter-spacing:-.02em}
 .mpt-mark{width:32px;height:32px;transition:transform .5s cubic-bezier(.16,1,.3,1)}
 .mpt-brand:hover .mpt-mark{transform:rotate(-8deg) scale(1.06)}
 .mpt-links{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:flex;gap:6px;padding:4px;border-radius:14px}
 .mpt-pill{position:absolute;left:0;top:4px;height:calc(100% - 8px);border-radius:10px;background:rgba(255,255,255,.1);box-shadow:inset 0 0 0 1px rgba(255,255,255,.1);transition:transform .55s cubic-bezier(.16,1,.3,1),width .55s cubic-bezier(.16,1,.3,1),opacity .3s ease;pointer-events:none}
 .mpt-link{position:relative;padding:8px 16px;font-size:16px;color:rgba(245,245,246,.86);border-radius:10px;transition:color .2s}
 .mpt-link:hover,.mpt-link[aria-current="true"]{color:#fff}
-.mpt-cta{display:grid;place-items:center;height:42px;padding:0 20px;border-radius:12px;font-size:15px;font-weight:550;letter-spacing:-.01em;background:linear-gradient(180deg,#3d3d41,#1c1c20);box-shadow:inset 0 1px 0 rgba(255,255,255,.12),inset 0 0 0 1px rgba(255,255,255,.06),0 6px 18px rgba(0,0,0,.35);transition:filter .2s,transform .2s}
+.mpt-cta{flex:none;display:grid;place-items:center;height:38px;padding:0 17px;border-radius:99px;font-size:14px;font-weight:600;background:#0a8cff;color:#fff}
 .mpt-cta:hover{filter:brightness(1.18)}
 .mpt-cta:active{transform:translateY(1px)}
-.mpt-burger{display:none;width:40px;height:40px;border-radius:12px;background:rgba(255,255,255,.08);box-shadow:inset 0 0 0 1px rgba(255,255,255,.14);place-items:center;align-content:center;gap:5px}
+.mpt-burger{display:none;flex:none;width:38px;height:38px;border-radius:50%;background:rgba(255,255,255,.12);place-items:center;align-content:center;gap:5px}
 .mpt-burger span{display:block;width:16px;height:1.6px;border-radius:2px;background:#fff;transition:transform .35s cubic-bezier(.16,1,.3,1)}
 .mpt-burger[aria-expanded="true"] span:first-child{transform:translateY(3.3px) rotate(45deg)}
 .mpt-burger[aria-expanded="true"] span:last-child{transform:translateY(-3.3px) rotate(-45deg)}
@@ -1783,9 +1783,9 @@ const MPT_CSS = `
 .mpt-plans{grid-template-columns:minmax(0,1fr);max-width:520px;margin:0 auto}
 }
 @media (max-width:760px){
-.mpt-links,.mpt-bar>.mpt-cta{display:none}
+.mpt-links{display:none}
 .mpt-burger{display:grid}
-.mpt-bar{height:64px}
+.mpt-brand{font-size:16px}
 .mpt-sheet{display:grid;position:absolute;top:70px;left:14px;right:14px;grid-template-rows:0fr;transition:grid-template-rows .4s cubic-bezier(.16,1,.3,1);pointer-events:none}
 .mpt-sheet[data-open="true"]{grid-template-rows:1fr;pointer-events:auto}
 .mpt-sheet-inner{overflow:hidden;min-height:0}
